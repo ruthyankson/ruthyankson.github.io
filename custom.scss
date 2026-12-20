@@ -1,0 +1,82 @@
+/*-- scss:defaults --*/
+
+// Brand fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+// Brand colours
+$brand-ink:    #0E3B43;  // deep teal: main colour
+$brand-amber:  #E8A33D;  // amber: the "light" accent
+$brand-amber-text: #9A5F0C;  // darker amber for text (passes contrast on white)
+$brand-mist:   #F4F7F7;  // soft background tint
+$brand-text:   #1F2A2E;
+
+$primary:   $brand-ink;
+$secondary: $brand-amber;
+$body-color: $brand-text;
+$link-color: $brand-ink;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family:   "Space Grotesk", "Inter", sans-serif;
+$headings-font-weight:   600;
+
+$navbar-bg: $brand-ink;
+$navbar-fg: #ffffff;
+$navbar-hl: $brand-amber;
+
+$footer-bg: $brand-mist;
+
+/*-- scss:rules --*/
+
+h1.title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: $brand-amber-text;
+  font-family: $headings-font-family;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+h2.hero-tagline {
+  border-bottom: none !important;
+  font-size: 2rem;
+  margin-top: 0.5rem;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: $brand-amber;
+  border-color: $brand-amber;
+  color: $brand-ink;
+}
+
+.toolkit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  background: $brand-mist;
+  border: 1px solid rgba($brand-ink, 0.15);
+  border-radius: 999px;
+  padding: 0.2rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
+
+h2 {
+  border-bottom: 2px solid rgba($brand-amber, 0.5);
+  padding-bottom: 0.25rem;
+}

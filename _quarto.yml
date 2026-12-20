@@ -3,7 +3,8 @@ project:
   output-dir: docs
 
 website:
-  title: "My Brand"
+  title: "Ruth Yankson"
+  description: "Ruth Yankson, Data Engineer: reliable data pipelines and the systems they run on."
   navbar:
     left:
       - href: index.qmd
@@ -21,7 +22,7 @@ format:
   html:
     theme:
       - cosmo
-      - brand
+      - custom.scss
     css: styles.css
     toc: true
 

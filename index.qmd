@@ -1,17 +1,43 @@
 ---
-title: "My Brand"
-html:
-    css: styles.css
+title: "Ruth Yankson"
+subtitle: "Data Engineer"
+image: img/ruth-yankson.jpg
+image-alt: "Portrait of Ruth Yankson"
+toc: false
+about:
+  template: trestles
+  image-width: 16em
+  image-shape: rounded
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/ruthyankson
+    - icon: github
+      text: GitHub
+      href: https://github.com/ruthyankson
 ---
 
-## Hello,
+## Bringing data to light {.hero-tagline}
 
-### _ _ _ I am Ruth Adwowa Yankson _ _ _, RAY for short.
+I build reliable data pipelines, and the databases and cloud systems they run on, so teams can trust their data and act on it.
 
-I **love** everything **computing**_ from documenting and painting with computers to developing software and working with data (either to make a machine intelligent or analyse information).
+[View my work](ghana_water_analysis.qmd){.btn .btn-primary .me-2}
+[Read my writing](blog.qmd){.btn .btn-outline-primary}
 
-When I'm not coding, I watch **wildlife documentary**. National Geographic (NATGeo) is my best. 
+## What I bring
 
-You can check me out on [LinkedIn](https://www.linkedin.com/in/ruthyankson)
+**A data science foundation.** Master of Data Science from UBC (Mastercard Foundation Scholar) and a B.Sc. (Honours) in Computer Science from KNUST.
 
-🙌🏼 Have a wonderful life!
+**A systems mindset.** 4+ years across healthcare, research, higher education and software development, working hands-on with databases, servers and AWS.
+
+**A builder's habits.** Python and SQL every day, plus production apps and APIs built with Django, Laravel and React Native.
+
+## Toolkit
+
+::: {.toolkit}
+[Python]{.chip} [SQL]{.chip} [pandas]{.chip} [scikit-learn]{.chip} [MySQL]{.chip} [AWS (EC2, S3)]{.chip} [REST APIs]{.chip} [Django]{.chip} [Laravel]{.chip} [Git]{.chip}
+:::
+
+## A little more
+
+I'm Ruth Adwowa Yankson, RAY for short. I grew up in Ghana, studied in Kumasi and now live in Vancouver. When I'm not wrangling data, I'm probably watching a wildlife documentary. National Geographic is my favourite.
