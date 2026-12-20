@@ -1,8 +1,6 @@
 project:
   type: website
   output-dir: docs
-  resources:
-    - files/Ruth-Yankson-CV.pdf
   render:
     - index.qmd
     - projects.qmd
@@ -32,10 +30,6 @@ website:
         text: Work with me
       - href: about.qmd
         text: About
-    right:
-      - href: files/Ruth-Yankson-CV.pdf
-        text: CV
-        icon: file-earmark-person
   page-footer:
     left: "© 2026 Ruth Yankson"
     right:

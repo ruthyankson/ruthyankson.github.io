@@ -34,5 +34,8 @@ I speak English, Akan and French. I keep learning every day, right now Databrick
 ::: {.memoji-note}
 ![](img/memoji-laugh.png){width=110px fig-alt="Memoji of Ruth, laughing"}
 
-Want the formal version? [Download my CV](files/Ruth-Yankson-CV.pdf){.btn .btn-outline-primary}
+Want to build something together?
+
+[Work with me](work-with-me.qmd){.btn .btn-primary .me-2}
+[Connect on LinkedIn](https://www.linkedin.com/in/ruthyankson){.btn .btn-outline-primary}
 :::
