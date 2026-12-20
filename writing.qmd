@@ -6,7 +6,6 @@ listing:
   contents:
     - blog.qmd
     - presentation.qmd
-    - presentation_video.qmd
   type: default
   sort: false
   fields: [image, title, description, date]

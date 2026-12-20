@@ -10,7 +10,6 @@ project:
     - writing.qmd
     - blog.qmd
     - presentation.qmd
-    - presentation_video.qmd
     - work-with-me.qmd
     - about.qmd
     - 404.qmd
