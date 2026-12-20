@@ -28,14 +28,16 @@ I build reliable data pipelines, and the databases and cloud systems they run on
 
 **A data science foundation.** Master of Data Science from UBC (Mastercard Foundation Scholar) and a B.Sc. (Honours) in Computer Science from KNUST.
 
-**A systems mindset.** 4+ years across healthcare, research, higher education and software development, working hands-on with databases, servers and AWS.
+**A systems mindset.** 4+ years across healthcare, research, higher education and software development, working hands-on with databases, Linux servers, Apache and AWS.
 
-**A builder's habits.** Python and SQL every day, plus production apps and APIs built with Django, Laravel and React Native.
+**Security built in.** I treat data protection as part of the pipeline, not an afterthought, and I keep my cybersecurity knowledge current every day.
+
+**Quick to adapt.** I learn new tools on the job and choose the right one for each project. Right now I'm learning Databricks.
 
 ## Toolkit
 
 ::: {.toolkit}
-[Python]{.chip} [SQL]{.chip} [pandas]{.chip} [scikit-learn]{.chip} [MySQL]{.chip} [AWS (EC2, S3)]{.chip} [REST APIs]{.chip} [Django]{.chip} [Laravel]{.chip} [Git]{.chip}
+[Python]{.chip} [SQL]{.chip} [pandas]{.chip} [MySQL]{.chip} [AWS (EC2, S3)]{.chip} [Linux (Ubuntu)]{.chip} [Apache]{.chip} [REST APIs]{.chip} [Git]{.chip} [Learning: Databricks]{.chip .chip-learning}
 :::
 
 ## A little more

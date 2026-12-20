@@ -32,14 +32,14 @@
     "href": "index.html#what-i-bring",
     "title": "Ruth Yankson",
     "section": "What I bring",
-    "text": "What I bring\nA data science foundation. Master of Data Science from UBC (Mastercard Foundation Scholar) and a B.Sc. (Honours) in Computer Science from KNUST.\nA systems mindset. 4+ years across healthcare, research, higher education and software development, working hands-on with databases, servers and AWS.\nA builder’s habits. Python and SQL every day, plus production apps and APIs built with Django, Laravel and React Native."
+    "text": "What I bring\nA data science foundation. Master of Data Science from UBC (Mastercard Foundation Scholar) and a B.Sc. (Honours) in Computer Science from KNUST.\nA systems mindset. 4+ years across healthcare, research, higher education and software development, working hands-on with databases, Linux servers, Apache and AWS.\nSecurity built in. I treat data protection as part of the pipeline, not an afterthought, and I keep my cybersecurity knowledge current every day.\nQuick to adapt. I learn new tools on the job and choose the right one for each project. Right now I’m learning Databricks."
   },
   {
     "objectID": "index.html#toolkit",
     "href": "index.html#toolkit",
     "title": "Ruth Yankson",
     "section": "Toolkit",
-    "text": "Toolkit\n\nPython SQL pandas scikit-learn MySQL AWS (EC2, S3) REST APIs Django Laravel Git"
+    "text": "Toolkit\n\nPython SQL pandas MySQL AWS (EC2, S3) Linux (Ubuntu) Apache REST APIs Git Learning: Databricks"
   },
   {
     "objectID": "index.html#a-little-more",
