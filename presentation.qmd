@@ -2,8 +2,10 @@
 title: "Generative AI Can't Replace Expertise"
 subtitle: "It Exposes Its Absence"
 author: "Ruth Yankson"
-date: "today"
+date: "2026-01-29"
 format:
+  beamer:
+    theme: Madrid
   revealjs:
     theme: sky
     transition: slide
@@ -106,14 +108,4 @@ Let’s take a look at the statistics. According to Techradar, 96% of developers
 So, are you convinced enough to up your game as a data scientist by studying rigorously and critically evaluating AI outputs? Or do you still want to stay complacent and let Gen AI control how you solve problems? Whatever you choose, remember that if Gen AI makes your work better, it’s because you were already good; If it makes your work worse, it's not because the tool failed: it's because it revealed what was missing.
 :::
 
----
-
-::: {.fragment .center}
-::: {.r-fit-text}
-**Thank you!**
-:::
-
-![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZmcmI4cTJtcjY0OGMxd25jem03emlldGxtMG91a2Nsa3RxMGtwYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/imHJKSWL5rt8n0fZO8/giphy.gif)
-
-:::
-
+## Thank you!
