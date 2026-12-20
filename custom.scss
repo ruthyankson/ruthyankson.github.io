@@ -156,3 +156,9 @@ h2 {
 @media (max-width: 768px) {
   .twonit-feature { grid-template-columns: 1fr; justify-items: center; }
 }
+
+.twonit-hero {
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba($brand-ink, 0.15);
+  margin: 1.5rem 0 0.5rem;
+}

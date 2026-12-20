@@ -1,6 +1,6 @@
 ---
 title: "Twonit"
-description: "A live platform where customers and artisans agree on custom garment orders in one place: measurements, approvals, changes and progress."
+description: "A live platform that brings customers and artisans into one shared workspace to record requirements, confirm specifications, manage changes and track custom garment orders."
 order: 2
 categories: [Product, Databases]
 image: img/twonit.jpg
@@ -10,6 +10,8 @@ image-alt: "Twonit project card"
 **My own product** · Founder and developer
 
 [Visit twonit.com](https://twonit.com/){.btn .btn-primary}
+
+![](img/twonit-website.png){fig-alt="Twonit home page with the headline Get custom work right, together, and a photo of a customer and a dressmaker looking at a phone" .rounded .twonit-hero}
 
 ## The problem
 
@@ -24,7 +26,7 @@ Twonit is **a shared home for an order, from spec to finished garment**. Every o
 
 - **Two sides, one order:** separate starting points for dressmakers and customers, both working on the same record.
 - **Dressmaker directory:** customers can browse dressmakers and start an order request.
-- **Built for phones**, where most of these conversations already happen.
+- **No download needed:** it works in any browser, on phone or desktop, and is free while in pilot.
 :::
 
 ## The data side
