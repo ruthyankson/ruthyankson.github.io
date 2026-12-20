@@ -33,9 +33,17 @@ h1.title {
 }
 
 .subtitle {
+  color: rgba($brand-text, 0.75);
+  font-family: $font-family-sans-serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+}
+
+.quarto-about-trestles .subtitle {
   color: $brand-amber-text;
   font-family: $headings-font-family;
   font-weight: 600;
+  font-size: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
@@ -87,3 +95,52 @@ h2 {
   border-color: rgba($brand-amber, 0.6);
   border-style: dashed;
 }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+  img { width: 100%; border-radius: 12px; }
+  h2 { margin-top: 0; }
+}
+@media (max-width: 768px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .about-photo { max-width: 320px; margin: 0 auto; }
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.service {
+  background: $brand-mist;
+  border-top: 4px solid $brand-amber;
+  border-radius: 10px;
+  padding: 1.25rem;
+  h3 { font-size: 1.15rem; margin-top: 0; }
+  p { margin-bottom: 0; }
+}
+
+.contact-cta, .coming-soon, .memoji-note {
+  text-align: center;
+  background: $brand-mist;
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  margin: 2rem 0;
+  img { margin: 0 auto 0.5rem; display: block; }
+  h3 { border-bottom: none; margin-top: 0.5rem; }
+}
+
+.quarto-grid-item {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba($brand-ink, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  &:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba($brand-ink, 0.12); }
+}
+
+.nav-footer a { color: $brand-ink; }

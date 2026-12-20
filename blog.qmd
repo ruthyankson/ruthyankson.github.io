@@ -1,4 +1,6 @@
 ---
+description: "Why generative AI amplifies expertise rather than replacing it, walked through the stages of the data science workflow."
+image: img/ds_workflow.png
 title: "Generative AI Can't Replace Expertise: It Exposes Its Absence"
 author: "Ruth Yankson"
 date: 2024-01-17

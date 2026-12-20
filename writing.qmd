@@ -1,0 +1,15 @@
+---
+title: "Writing & talks"
+subtitle: "Thoughts on data, AI and building things that last."
+toc: false
+listing:
+  contents:
+    - blog.qmd
+    - presentation.qmd
+    - presentation_video.qmd
+  type: default
+  sort: false
+  fields: [image, title, description, date]
+  image-placeholder: img/ds_workflow.png
+page-layout: article
+---

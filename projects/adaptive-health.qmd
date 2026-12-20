@@ -1,0 +1,28 @@
+---
+title: "Adaptive Health AI"
+description: "A reproducible health data science project with pinned environments, lock files and a published Docker image."
+order: 6
+categories: [Reproducibility, Containers, AI]
+image: img/adaptive-health.jpg
+image-alt: "Adaptive Health AI project card"
+---
+
+**Personal project**
+
+[View on GitHub](https://github.com/ruthyankson/adaptive-health-ai){.btn .btn-primary}
+
+## The problem
+
+Health data science work is only useful if others can rerun it and get the same result. This project explores user-adaptive, responsible AI for health promotion and risk-aware decision support, built so that every run is reproducible.
+
+## What I built
+
+- **Deterministic environments:** an explicit conda lock file for Linux, plus a script that pins installed versions back into `environment.yml` for Windows and macOS development.
+- **Containers:** a Docker image published to Docker Hub, so the app runs with one command.
+- **Modular structure** for experimenting with public health datasets, baseline models and lightweight API deployment.
+
+The focus is decision support with human oversight, not automated clinical decisions.
+
+## Stack
+
+Python · conda (lock files) · Docker · APIs

@@ -1,0 +1,32 @@
+---
+title: "Admissions ETL & Review Automation"
+description: "The ETL and automation layer behind a new admissions process for 30,000+ applications, cutting reviewer time per applicant by about 80%."
+order: 2
+categories: [Pipelines, Automation, Dashboards]
+image: img/admissions-etl.jpg
+image-alt: "Admissions ETL and Review Automation project card"
+---
+
+**Mastercard Foundation Scholars Program, UBC** · Program Assistant, Admissions and Data Analyst · August 2026 to present
+
+## The problem
+
+A new admissions process had to handle more than 30,000 applications arriving in different formats and stages. Reviewers were spending 15 to 30 minutes per applicant pulling documents together by hand.
+
+## What I built
+
+- **ETL and automation layer:** data cleaning, document reconciliation, validation rules and audit logging for every application.
+- **Data harmonization:** normalized records from different admissions stages and sources so they could be analysed across the whole pipeline.
+- **Review pipeline:** reviewer forms in VBA and Bash scripts for batch document downloads.
+- **Power BI dashboard:** analysis of 17,000+ complete applications, used by leadership to report to the partner foundation and faculties.
+
+## Results
+
+- Review time per applicant dropped from an estimated **15–30 minutes to 3–7 minutes**, roughly an 80% reduction.
+- Leadership called the new process a "huge leap forward".
+
+## Stack
+
+Python (pandas) · SQL · VBA · Bash · Power BI
+
+*This is internal work, so no data or code is shown.*

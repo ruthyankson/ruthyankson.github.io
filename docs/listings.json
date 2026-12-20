@@ -1,0 +1,22 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/wildfire.html",
+      "/projects/admissions-etl.html",
+      "/projects/radiotherapy.html",
+      "/projects/review-search.html",
+      "/projects/event-trace.html",
+      "/projects/adaptive-health.html",
+      "/projects/lakehouse.html"
+    ]
+  },
+  {
+    "listing": "/writing.html",
+    "items": [
+      "/blog.html",
+      "/presentation.pdf",
+      "/presentation_video.html"
+    ]
+  }
+]

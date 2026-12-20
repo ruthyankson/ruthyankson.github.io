@@ -1,0 +1,16 @@
+---
+title: "Lakehouse Pipeline on Databricks"
+description: "Coming soon: an end-to-end pipeline from raw data to analytics-ready tables, built while I learn Databricks."
+order: 7
+categories: [Pipelines, Coming soon]
+image: img/lakehouse.jpg
+image-alt: "Lakehouse Pipeline on Databricks project card, coming soon"
+---
+
+::: {.coming-soon}
+![](../img/memoji-pout.png){width=140px fig-alt="Memoji of Ruth, pouting"}
+
+**This one is still in the oven.**
+
+I'm building an end-to-end lakehouse pipeline on Databricks: ingesting raw data, transforming it into clean, tested tables, and serving it for analysis. Check back soon.
+:::

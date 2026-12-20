@@ -1,4 +1,7 @@
 ---
+description: "Video recording of my first presentation on generative AI and expertise."
+date: "2026-01-29"
+image: img/takecharge.png
 title: "First Presentation"
 format: html
 ---

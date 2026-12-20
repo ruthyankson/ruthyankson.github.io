@@ -1,0 +1,30 @@
+---
+title: "Radiotherapy Incident Learning System"
+description: "A clinical incident database and app for radiotherapy quality management, tracking incidents for 5,000+ patients and backing two peer-reviewed papers."
+order: 3
+categories: [Databases, Healthcare]
+image: img/radiotherapy.jpg
+image-alt: "Radiotherapy Incident Learning System project card"
+---
+
+**Komfo Anokye Teaching Hospital, Oncology Directorate (Ghana)** · Software Engineer, Volunteer Research Assistant · December 2019 to August 2022
+
+## The problem
+
+The radiotherapy department needed a reliable way to record and learn from clinical incidents, so that patterns could be spotted and patient safety improved.
+
+## What I built
+
+- A **clinical incident learning database and application** (Angular front end, Laravel and MySQL back end) used to track incidents for **5,000+ patients**.
+- A normalized relational data model for incident data, with **controlled access to sensitive patient information**, so the data could support reliable risk analysis.
+
+## Results
+
+The system's outcomes were analysed in two peer-reviewed publications I co-authored:
+
+- Addison, E.C.D.K., Yankson, R., & Ngoah, A. (2022). [Web-Based Radiotherapy Incident Analysis System](https://bit.ly/4aFaP36). *European Journal of Technology*, 6(1), 30–41.
+- Addison, E.C.D.K., Yankson, R., Ngoah, A., Boakye, F., & Preko, K. (2022). [Using Incident Learning in Radiation Therapy: The First-Hand Experience in a Low-Income Setting Using Cutting-Edge Technology](https://bit.ly/3vl4OIC). *European Journal of Physical Sciences*, 5(1), 1–13.
+
+## Stack
+
+MySQL · relational data modelling · Laravel · Angular · access control

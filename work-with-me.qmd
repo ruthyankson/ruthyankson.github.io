@@ -1,0 +1,53 @@
+---
+title: "Work with me"
+toc: false
+---
+
+::: {.about-grid}
+::: {.about-photo}
+![](img/ruth-yankson-arms-crossed.jpg){fig-alt="Ruth Yankson standing with arms crossed, smiling" .rounded}
+:::
+
+::: {.about-text}
+## Your data, working for you
+
+Small teams and non-profits often have the data they need, but it's scattered across spreadsheets, systems and inboxes. I help bring it together, clean it up and make it useful, so you spend less time wrangling and more time deciding.
+
+I've done this for hospitals, a university admissions office handling 30,000+ applications, and a non-profit tracking wildfires across Canada.
+:::
+:::
+
+## How I can help
+
+::: {.services}
+::: {.service}
+### Data pipelines & automation
+Pull data from APIs, files and spreadsheets, clean and validate it, and keep it updated automatically. No more copy-paste.
+:::
+
+::: {.service}
+### Databases & data cleanup
+Design or tidy up a database, bring messy records into one consistent shape, and set sensible access controls.
+:::
+
+::: {.service}
+### Dashboards & reporting
+Clear dashboards in Power BI or on the web that answer the questions your team actually asks.
+:::
+:::
+
+## How it works
+
+1. **A free 15-minute call.** You tell me what's slowing you down.
+2. **A short proposal.** What I'll build, how long it takes and what it costs.
+3. **Build.** I share progress as I go, so there are no surprises.
+4. **Handover.** You get documentation and a walkthrough, so your team can run it without me.
+
+::: {.contact-cta}
+![](img/memoji-smile.png){width=120px fig-alt="Memoji of Ruth, smiling"}
+
+### Let's talk
+
+[Email me](mailto:adwowayankson@gmail.com?subject=Working%20together){.btn .btn-primary .me-2}
+[Connect on LinkedIn](https://www.linkedin.com/in/ruthyankson){.btn .btn-outline-primary}
+:::

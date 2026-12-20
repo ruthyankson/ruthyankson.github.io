@@ -1,5 +1,38 @@
 ---
 title: "About"
+toc: false
 ---
 
-It's all about RAY. Stay **positive**_ life is always **good on the brightside**.
+::: {.about-grid}
+::: {.about-photo}
+![](img/ruth-yankson-seated.jpg){fig-alt="Ruth Yankson seated, smiling" .rounded}
+:::
+
+::: {.about-text}
+## Hi, I'm Ruth, or RAY for short.
+
+I'm a data engineer who likes to know how things work all the way down: where data comes from, how it moves, where it lives, and who is allowed to see it.
+
+**It started in hospitals in Ghana.** While studying Computer Science at KNUST, I volunteered at Komfo Anokye Teaching Hospital and built a radiotherapy incident learning system that tracked incidents for more than 5,000 patients. That work led to two peer-reviewed papers, and it taught me that data systems matter most when people's safety depends on them. I graduated with First Class Honours and was named Best Female Computer Science Graduate.
+
+**Then software, then data science.** I built a quality-assurance system for a hospital radiology department, joined a US health-tech startup as a product developer, and came to Vancouver as a Mastercard Foundation Scholar for my Master of Data Science at UBC.
+
+**Now I build pipelines.** At UBC I built the ETL and automation layer for an admissions process handling more than 30,000 applications. As a volunteer, I built a live wildfire dashboard fed by government APIs. The common thread: turning messy data into something people can trust and act on.
+:::
+:::
+
+## Recognition
+
+- First Place, Responsible AI Track Poster Presentation, Canadian AI Conference (2026)
+- Highest-scoring Ghanaian, ALX Data Science Hackathon (2024)
+- Best Female Computer Science Graduate, KNUST (2020)
+
+## Outside work
+
+I speak English, Akan and French. I keep learning every day, right now Databricks and cybersecurity. And when I'm not wrangling data, I'm probably watching a wildlife documentary. National Geographic is my favourite.
+
+::: {.memoji-note}
+![](img/memoji-laugh.png){width=110px fig-alt="Memoji of Ruth, laughing"}
+
+Want the formal version? [Download my CV](files/Ruth-Yankson-CV.pdf){.btn .btn-outline-primary}
+:::

@@ -1,4 +1,6 @@
 ---
+description: "Slides from my talk on generative AI and data science expertise."
+image: img/ds_workflow.png
 title: "Generative AI Can't Replace Expertise"
 subtitle: "It Exposes Its Absence"
 author: "Ruth Yankson"

@@ -1,18 +1,54 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/Ruth-Yankson-CV.pdf
+  render:
+    - index.qmd
+    - projects.qmd
+    - projects/*.qmd
+    - writing.qmd
+    - blog.qmd
+    - presentation.qmd
+    - presentation_video.qmd
+    - work-with-me.qmd
+    - about.qmd
+    - 404.qmd
+    - ghana_water_analysis.qmd
 
 website:
   title: "Ruth Yankson"
   description: "Ruth Yankson, Data Engineer: reliable data pipelines and the systems they run on."
+  site-url: https://ruthyankson.github.io
+  favicon: img/memoji-smile.png
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: writing.qmd
+        text: Writing
+      - href: work-with-me.qmd
+        text: Work with me
       - href: about.qmd
         text: About
-      - href: blog.qmd
-        text: Blog
+    right:
+      - href: files/Ruth-Yankson-CV.pdf
+        text: CV
+        icon: file-earmark-person
+  page-footer:
+    left: "© 2026 Ruth Yankson"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/ruthyankson
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/ruthyankson
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:adwowayankson@gmail.com
+        aria-label: Email
 
 format:
   html:
@@ -21,6 +57,3 @@ format:
       - custom.scss
     css: styles.css
     toc: true
-
-
-

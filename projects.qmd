@@ -1,0 +1,17 @@
+---
+title: "Projects"
+subtitle: "Pipelines, databases and data products I've built, from hospitals in Ghana to admissions at UBC."
+toc: false
+listing:
+  contents: projects/*.qmd
+  type: grid
+  grid-columns: 3
+  sort: "order"
+  categories: true
+  fields: [image, title, description, categories]
+  image-height: 180px
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: false
+---

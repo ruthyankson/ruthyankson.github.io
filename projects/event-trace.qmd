@@ -1,0 +1,33 @@
+---
+title: "Event Trace Extractor"
+description: "A rule-based NLP web app that turns free-text reports into structured events: what happened, who was involved, when and where."
+order: 5
+categories: [NLP, APIs]
+image: img/event-trace.jpg
+image-alt: "Event Trace Extractor project card"
+---
+
+**Open-source project**
+
+[View on GitHub](https://github.com/ruthyankson/event_trace_extractor){.btn .btn-primary}
+
+## The problem
+
+Many important records, such as workplace incident reports, clinical incident notes and disaster reports, are written as free text. They are easy to write but hard to search, compare or analyse.
+
+## What I built
+
+A FastAPI web app that takes a narrative and returns a list of structured events. Each event has its trigger, subject, object, time, location and a completeness score from 0.0 to 1.0.
+
+- **Event detection** from action verbs
+- **Entity extraction** of subjects and objects using dependency parsing
+- **Time tagging** that ignores look-alikes such as "10-year-old"
+- **Location detection** from named entities and prepositional phrases
+
+![Events extracted from a workplace incident report](img/event-trace-screenshot.jpg){fig-alt="Screenshot of the Event Trace Extractor showing events pulled from an incident report"}
+
+The long-term goal is to turn reports like these into structured, searchable event timelines.
+
+## Stack
+
+Python · FastAPI · spaCy

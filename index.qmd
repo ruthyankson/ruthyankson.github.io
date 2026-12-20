@@ -21,8 +21,8 @@ about:
 
 I build reliable data pipelines, and the databases and cloud systems they run on, so teams can trust their data and act on it.
 
-[View my work](ghana_water_analysis.qmd){.btn .btn-primary .me-2}
-[Read my writing](blog.qmd){.btn .btn-outline-primary}
+[View my work](projects.qmd){.btn .btn-primary .me-2}
+[Work with me](work-with-me.qmd){.btn .btn-outline-primary}
 
 ## What I bring
 

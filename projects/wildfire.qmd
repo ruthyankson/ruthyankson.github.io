@@ -1,0 +1,30 @@
+---
+title: "Wildfire Risk & Equity Dashboard"
+description: "A public dashboard that pulls live government wildfire data through REST APIs onto an interactive map with equity indicators, plus a grounded AI assistant."
+order: 1
+categories: [Pipelines, Dashboards, AI]
+image: img/wildfire.jpg
+image-alt: "Wildfire Risk and Equity Dashboard project card"
+---
+
+**Women Environmental Programme Canada** · Volunteer Data Scientist · March 2026 to present
+
+[Open the live dashboard](https://01a0e5af-9b25-35f7-c523-06a547666902.share.connect.posit.cloud/){.btn .btn-primary}
+
+## The problem
+
+Wildfire data in Canada is public, but it is spread across government sources and hard for community groups to read. The organization needed one place to see where fires are and which communities are most exposed.
+
+## What I built
+
+- A data pipeline that ingests **live government wildfire data through REST APIs** and maps it alongside equity indicators.
+- Testing and deployment for the full app, which I took from idea to production on my own initiative.
+- A **grounded AI assistant** (Groq / Llama via chatlas) inside the dashboard. I engineered the system prompt and context pipeline so answers stay limited to the app's own data, and chose hosting that keeps it free to run.
+
+## A data-integrity fix
+
+Two of the government APIs used incompatible geographic coding systems, so some fires showed up in the wrong place. I traced the defect, restored correct locations through independent verification, and documented the root cause so it does not come back.
+
+## Stack
+
+Python · REST APIs · interactive mapping · LLM integration (Groq, Llama, chatlas) · Posit Connect Cloud

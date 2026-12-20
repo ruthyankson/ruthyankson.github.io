@@ -1,0 +1,24 @@
+---
+title: "Amazon Review Search & Q&A"
+description: "Hybrid keyword and semantic search over 700K+ Amazon reviews, with a retrieval-augmented pipeline for grounded answers."
+order: 4
+categories: [Search, AI, Pipelines]
+image: img/review-search.jpg
+image-alt: "Amazon Review Search and Q&A project card"
+---
+
+**Project** · February 2026
+
+## The problem
+
+Shoppers ask questions in plain language, but reviews are long and repetitive. The goal was to find the most relevant reviews for any query and answer questions using only what reviewers actually said.
+
+## What I built
+
+- **Hybrid search over 700,000+ reviews**, combining BM25 keyword search with semantic retrieval and merging the results with Reciprocal Rank Fusion.
+- A **retrieval-augmented generation (RAG) pipeline** using FAISS and sentence-transformer embeddings, so the language model answers from retrieved reviews rather than guessing.
+- **Evaluation** with top-k precision and recall, plus manual review of the answers.
+
+## Stack
+
+Python · FAISS · sentence-transformers · BM25 · Reciprocal Rank Fusion
