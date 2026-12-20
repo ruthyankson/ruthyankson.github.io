@@ -144,3 +144,15 @@ h2 {
 }
 
 .nav-footer a { color: $brand-ink; }
+
+.twonit-feature {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin: 1.5rem 0;
+  img { border-radius: 18px; box-shadow: 0 10px 30px rgba($brand-ink, 0.18); }
+}
+@media (max-width: 768px) {
+  .twonit-feature { grid-template-columns: 1fr; justify-items: center; }
+}

@@ -17,7 +17,15 @@ Custom clothing goes wrong when details get lost between the customer and the dr
 
 ## What I built
 
-Twonit gives customers and artisans **one shared place to agree on the work**. Every order keeps its measurements, approvals, changes and progress together, so both sides can see exactly where things stand.
+Twonit is **a shared home for an order, from spec to finished garment**. Every order keeps its measurements, approvals, changes and progress together, so the customer and the dressmaker can both see exactly where things stand.
+
+::: {.twonit-feature}
+![](img/twonit-screenshot.png){fig-alt="Twonit welcome screen on a phone, with buttons for dressmakers and customers and a link to browse the dressmaker directory" width=300px .rounded}
+
+- **Two sides, one order:** separate starting points for dressmakers and customers, both working on the same record.
+- **Dressmaker directory:** customers can browse dressmakers and start an order request.
+- **Built for phones**, where most of these conversations already happen.
+:::
 
 ## The data side
 
