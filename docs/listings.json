@@ -3,6 +3,7 @@
     "listing": "/projects.html",
     "items": [
       "/projects/wildfire.html",
+      "/projects/twonit.html",
       "/projects/admissions-etl.html",
       "/projects/radiotherapy.html",
       "/projects/review-search.html",
@@ -14,8 +15,7 @@
   {
     "listing": "/writing.html",
     "items": [
-      "/blog.html",
-      "/presentation.pdf"
+      "/blog.html"
     ]
   }
 ]

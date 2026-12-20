@@ -1,7 +1,7 @@
 ---
 title: "Amazon Review Search & Q&A"
 description: "Hybrid keyword and semantic search over 700K+ Amazon reviews, with a retrieval-augmented pipeline for grounded answers."
-order: 4
+order: 5
 categories: [Search, AI, Pipelines]
 image: img/review-search.jpg
 image-alt: "Amazon Review Search and Q&A project card"

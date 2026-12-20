@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Health AI"
 description: "A reproducible health data science project with pinned environments, lock files and a published Docker image."
-order: 6
+order: 7
 categories: [Reproducibility, Containers, AI]
 image: img/adaptive-health.jpg
 image-alt: "Adaptive Health AI project card"

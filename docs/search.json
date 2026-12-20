@@ -172,7 +172,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Wildfire Risk & Equity Dashboard\n\n\n\nPipelines\n\nDashboards\n\nAI\n\n\n\nA public dashboard that pulls live government wildfire data through REST APIs onto an interactive map with equity indicators, plus a grounded AI assistant.\n\n\n\n\n\n\n\n\n\n\n\n\nAdmissions ETL & Review Automation\n\n\n\nPipelines\n\nAutomation\n\nDashboards\n\n\n\nThe ETL and automation layer behind a new admissions process for 30,000+ applications, cutting reviewer time per applicant by about 80%.\n\n\n\n\n\n\n\n\n\n\n\n\nRadiotherapy Incident Learning System\n\n\n\nDatabases\n\nHealthcare\n\n\n\nA clinical incident database and app for radiotherapy quality management, tracking incidents for 5,000+ patients and backing two peer-reviewed papers.\n\n\n\n\n\n\n\n\n\n\n\n\nAmazon Review Search & Q&A\n\n\n\nSearch\n\nAI\n\nPipelines\n\n\n\nHybrid keyword and semantic search over 700K+ Amazon reviews, with a retrieval-augmented pipeline for grounded answers.\n\n\n\n\n\n\n\n\n\n\n\n\nEvent Trace Extractor\n\n\n\nNLP\n\nAPIs\n\n\n\nA rule-based NLP web app that turns free-text reports into structured events: what happened, who was involved, when and where.\n\n\n\n\n\n\n\n\n\n\n\n\nAdaptive Health AI\n\n\n\nReproducibility\n\nContainers\n\nAI\n\n\n\nA reproducible health data science project with pinned environments, lock files and a published Docker image.\n\n\n\n\n\n\n\n\n\n\n\n\nLakehouse Pipeline on Databricks\n\n\n\nPipelines\n\nComing soon\n\n\n\nComing soon: an end-to-end pipeline from raw data to analytics-ready tables, built while I learn Databricks.\n\n\n\n\n\nNo matching items"
+    "text": "Wildfire Risk & Equity Dashboard\n\n\n\nPipelines\n\nDashboards\n\nAI\n\n\n\nA public dashboard that pulls live government wildfire data through REST APIs onto an interactive map with equity indicators, plus a grounded AI assistant.\n\n\n\n\n\n\n\n\n\n\n\n\nTwonit\n\n\n\nProduct\n\nDatabases\n\n\n\nA live platform where customers and artisans agree on custom garment orders in one place: measurements, approvals, changes and progress.\n\n\n\n\n\n\n\n\n\n\n\n\nAdmissions ETL & Review Automation\n\n\n\nPipelines\n\nAutomation\n\nDashboards\n\n\n\nThe ETL and automation layer behind a new admissions process for 30,000+ applications, cutting reviewer time per applicant by about 80%.\n\n\n\n\n\n\n\n\n\n\n\n\nRadiotherapy Incident Learning System\n\n\n\nDatabases\n\nHealthcare\n\n\n\nA clinical incident database and app for radiotherapy quality management, tracking incidents for 5,000+ patients and backing two peer-reviewed papers.\n\n\n\n\n\n\n\n\n\n\n\n\nAmazon Review Search & Q&A\n\n\n\nSearch\n\nAI\n\nPipelines\n\n\n\nHybrid keyword and semantic search over 700K+ Amazon reviews, with a retrieval-augmented pipeline for grounded answers.\n\n\n\n\n\n\n\n\n\n\n\n\nEvent Trace Extractor\n\n\n\nNLP\n\nAPIs\n\n\n\nA rule-based NLP web app that turns free-text reports into structured events: what happened, who was involved, when and where.\n\n\n\n\n\n\n\n\n\n\n\n\nAdaptive Health AI\n\n\n\nReproducibility\n\nContainers\n\nAI\n\n\n\nA reproducible health data science project with pinned environments, lock files and a published Docker image.\n\n\n\n\n\n\n\n\n\n\n\n\nLakehouse Pipeline on Databricks\n\n\n\nPipelines\n\nComing soon\n\n\n\nComing soon: an end-to-end pipeline from raw data to analytics-ready tables, built while I learn Databricks.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/adaptive-health.html",
@@ -375,7 +375,7 @@
     "href": "writing.html",
     "title": "Writing & talks",
     "section": "",
-    "text": "Generative AI Can’t Replace Expertise: It Exposes Its Absence\n\n\n\nWhy generative AI amplifies expertise rather than replacing it, walked through the stages of the data science workflow.\n\n\n\n\n\n\nJan 17, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nGenerative AI Can’t Replace Expertise\n\n\n\nSlides from my talk on generative AI and data science expertise.\n\n\n\n\n\n\nJan 29, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Generative AI Can’t Replace Expertise: It Exposes Its Absence\n\n\n\nWhy generative AI amplifies expertise rather than replacing it, walked through the stages of the data science workflow.\n\n\n\n\n\n\nJan 17, 2024\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "work-with-me.html",
@@ -425,5 +425,47 @@
     "title": "About",
     "section": "Outside work",
     "text": "Outside work\nI speak English, Akan and French. I keep learning every day, right now Databricks and cybersecurity. And when I’m not wrangling data, I’m probably watching a wildlife documentary. National Geographic is my favourite.\n\n\nWant the formal version? Download my CV"
+  },
+  {
+    "objectID": "projects/twonit.html",
+    "href": "projects/twonit.html",
+    "title": "Twonit",
+    "section": "",
+    "text": "My own product · Founder and developer\nVisit twonit.com"
+  },
+  {
+    "objectID": "projects/twonit.html#the-problem",
+    "href": "projects/twonit.html#the-problem",
+    "title": "Twonit",
+    "section": "The problem",
+    "text": "The problem\nCustom clothing goes wrong when details get lost between the customer and the dressmaker: a measurement in one chat, an approval in another, a change request nobody wrote down. Both sides end up guessing."
+  },
+  {
+    "objectID": "projects/twonit.html#what-i-built",
+    "href": "projects/twonit.html#what-i-built",
+    "title": "Twonit",
+    "section": "What I built",
+    "text": "What I built\nTwonit gives customers and artisans one shared place to agree on the work. Every order keeps its measurements, approvals, changes and progress together, so both sides can see exactly where things stand."
+  },
+  {
+    "objectID": "projects/twonit.html#the-data-side",
+    "href": "projects/twonit.html#the-data-side",
+    "title": "Twonit",
+    "section": "The data side",
+    "text": "The data side\n\nTwonit runs on Supabase, with a Postgres database, user authentication and file storage for reference images.\nI migrated the whole platform to a new Supabase project: the database, user accounts and every stored image, using one-time scripts that keep service keys out of files."
+  },
+  {
+    "objectID": "projects/twonit.html#whats-next",
+    "href": "projects/twonit.html#whats-next",
+    "title": "Twonit",
+    "section": "What’s next",
+    "text": "What’s next\nI’m testing Twonit with dressmakers and designers. Next I’m adding support for bulk orders, to help designers who sell in volume manage their businesses."
+  },
+  {
+    "objectID": "projects/twonit.html#stack",
+    "href": "projects/twonit.html#stack",
+    "title": "Twonit",
+    "section": "Stack",
+    "text": "Stack\nSupabase (Postgres, Auth, Storage) · JavaScript"
   }
 ]

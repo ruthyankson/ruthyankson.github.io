@@ -1,7 +1,7 @@
 ---
 title: "Event Trace Extractor"
 description: "A rule-based NLP web app that turns free-text reports into structured events: what happened, who was involved, when and where."
-order: 5
+order: 6
 categories: [NLP, APIs]
 image: img/event-trace.jpg
 image-alt: "Event Trace Extractor project card"

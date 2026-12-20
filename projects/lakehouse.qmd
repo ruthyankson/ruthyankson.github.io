@@ -1,7 +1,7 @@
 ---
 title: "Lakehouse Pipeline on Databricks"
 description: "Coming soon: an end-to-end pipeline from raw data to analytics-ready tables, built while I learn Databricks."
-order: 7
+order: 8
 categories: [Pipelines, Coming soon]
 image: img/lakehouse.jpg
 image-alt: "Lakehouse Pipeline on Databricks project card, coming soon"

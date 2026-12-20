@@ -1,0 +1,33 @@
+---
+title: "Twonit"
+description: "A live platform where customers and artisans agree on custom garment orders in one place: measurements, approvals, changes and progress."
+order: 2
+categories: [Product, Databases]
+image: img/twonit.jpg
+image-alt: "Twonit project card"
+---
+
+**My own product** · Founder and developer
+
+[Visit twonit.com](https://twonit.com/){.btn .btn-primary}
+
+## The problem
+
+Custom clothing goes wrong when details get lost between the customer and the dressmaker: a measurement in one chat, an approval in another, a change request nobody wrote down. Both sides end up guessing.
+
+## What I built
+
+Twonit gives customers and artisans **one shared place to agree on the work**. Every order keeps its measurements, approvals, changes and progress together, so both sides can see exactly where things stand.
+
+## The data side
+
+- Twonit runs on **Supabase**, with a Postgres database, user authentication and file storage for reference images.
+- I **migrated the whole platform to a new Supabase project**: the database, user accounts and every stored image, using one-time scripts that keep service keys out of files.
+
+## What's next
+
+I'm testing Twonit with dressmakers and designers. Next I'm adding support for bulk orders, to help designers who sell in volume manage their businesses.
+
+## Stack
+
+Supabase (Postgres, Auth, Storage) · JavaScript

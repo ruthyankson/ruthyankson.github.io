@@ -5,7 +5,6 @@ toc: false
 listing:
   contents:
     - blog.qmd
-    - presentation.qmd
   type: default
   sort: false
   fields: [image, title, description, date]

@@ -1,7 +1,7 @@
 ---
 title: "Admissions ETL & Review Automation"
 description: "The ETL and automation layer behind a new admissions process for 30,000+ applications, cutting reviewer time per applicant by about 80%."
-order: 2
+order: 3
 categories: [Pipelines, Automation, Dashboards]
 image: img/admissions-etl.jpg
 image-alt: "Admissions ETL and Review Automation project card"
