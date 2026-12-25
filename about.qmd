@@ -27,9 +27,13 @@ I'm a data engineer who likes to know how things work all the way down: where da
 - Highest-scoring Ghanaian, ALX Data Science Hackathon (2024)
 - Best Female Computer Science Graduate, KNUST (2020)
 
-## Outside work
+## Beyond the Code
 
-I speak English, Akan and French. I keep learning every day, right now Databricks and cybersecurity. And when I'm not wrangling data, I'm probably watching a wildlife documentary. National Geographic is my favourite.
+Curiosity shapes much of who I am, both professionally and personally. I speak English, Akan and French, and I am a lifelong learner, currently deepening my expertise in Databricks and cybersecurity.
+
+Away from technology, I enjoy solving puzzles, cycling, knitting, reading novels, and expressing my creativity through poetry and storytelling. I also have a fascination with the natural world, particularly wildlife documentaries; National Geographic is a personal favourite.
+
+Whether I am exploring a new technology, discovering a different perspective, or creating something from scratch, I find joy in learning, connecting ideas, and making meaningful discoveries.
 
 ::: {.memoji-note}
 ![](img/memoji-laugh.png){width=110px fig-alt="Memoji of Ruth, laughing"}
