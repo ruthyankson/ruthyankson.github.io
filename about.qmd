@@ -29,7 +29,7 @@ I'm a data engineer who likes to know how things work all the way down: where da
 
 ## Beyond the Code
 
-Curiosity shapes much of who I am, both professionally and personally. I speak English, Akan and French, and I am a lifelong learner, currently deepening my expertise in Databricks and cybersecurity.
+Curiosity shapes much of who I am, both professionally and personally. I speak English, Akan and French, and I'm currently building my skills in Databricks and cybersecurity.
 
 Away from technology, I enjoy solving puzzles, cycling, knitting, reading novels, and expressing my creativity through poetry and storytelling. I also have a fascination with the natural world, particularly wildlife documentaries; National Geographic is a personal favourite.
 

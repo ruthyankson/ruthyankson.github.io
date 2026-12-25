@@ -40,6 +40,6 @@ I build reliable data pipelines, and the databases and cloud systems they run on
 [Python]{.chip} [SQL]{.chip} [pandas]{.chip} [MySQL]{.chip} [AWS (EC2, S3)]{.chip} [Linux (Ubuntu)]{.chip} [Apache]{.chip} [REST APIs]{.chip} [Git]{.chip} [Learning: Databricks]{.chip .chip-learning}
 :::
 
-## A little more
+## Get to know me
 
-I'm Ruth Adwowa Yankson, RAY for short. I grew up in Ghana, studied in Kumasi and now live in Vancouver. When I'm not wrangling data, I'm probably watching a wildlife documentary. National Geographic is my favourite.
+Curious about the person behind the pipelines? [Read my story →](about.qmd)
