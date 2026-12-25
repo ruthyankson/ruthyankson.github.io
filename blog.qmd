@@ -3,7 +3,7 @@ description: "Why generative AI amplifies expertise rather than replacing it, wa
 image: img/ds_workflow.png
 title: "Generative AI Can't Replace Expertise: It Exposes Its Absence"
 author: "Ruth Yankson"
-date: 2024-01-17
+date: 2026-01-17
 categories: [data science, generative ai, machine learning]
 html:
     toc: true
