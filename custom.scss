@@ -162,3 +162,11 @@ h2 {
   box-shadow: 0 10px 30px rgba($brand-ink, 0.15);
   margin: 1.5rem 0 0.5rem;
 }
+
+// Show project thumbnails whole, at their 12:7 shape
+.quarto-grid-item img.thumbnail-image {
+  height: auto !important;
+  aspect-ratio: 12 / 7;
+  object-fit: cover;
+  width: 100%;
+}
